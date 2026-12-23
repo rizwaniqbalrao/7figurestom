@@ -36,8 +36,8 @@
   "name": "react",
   "private": true,
   "scripts": {
-    "build": "node init && vite build",
-    "dev": "node init && vite",
+    "build": "vite build",
+    "dev": "vite",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "type-check": "tsc --noEmit --project tsconfig.app.json"
